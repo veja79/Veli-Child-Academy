@@ -7,7 +7,9 @@
   "assets": {
     "directory": "./dist",
     // Serve index.html for page addresses like /register so direct links and refreshes work
-    "not_found_handling": "single-page-application"
+    "not_found_handling": "single-page-application",
+    // Serve .html files exactly as named (no redirect), so Google's verification file works
+    "html_handling": "none"
   },
   // Preview links for pull requests (Cloudflare Worker Previews)
   "preview_urls": true,
